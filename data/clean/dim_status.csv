@@ -1,0 +1,9 @@
+status_id,status_name
+1,approved
+2,canceled
+3,created
+4,delivered
+5,invoiced
+6,processing
+7,shipped
+8,unavailable
