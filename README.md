@@ -76,7 +76,7 @@ made for each:
 
 **Query 3 — Late delivery rate by state:**
 
-![Late delivery rate by state query result](analytics_output/late_delivery_by_state.png)
+![Late delivery rate by state query result](analytics_output/late_delivery_by_states.png)
 
 
 ## How to run it
