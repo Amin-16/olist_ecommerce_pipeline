@@ -1,5 +1,5 @@
 data/raw/*.csv
-
+data/clean/*.csv
 venv/
 .venv/
 env/
